@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>YouTube Loader</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        width: 260px;
+        padding: 12px;
+      }
+      input {
+        width: 100%;
+        padding: 6px;
+        margin-bottom: 8px;
+        box-sizing: border-box;
+      }
+      button {
+        width: 100%;
+        background-color: #c4302b;
+        color: white;
+        border: none;
+        padding: 8px;
+        border-radius: 4px;
+        cursor: pointer;
+        margin-bottom: 6px;
+      }
+      button:hover {
+        background-color: #a32924;
+      }
+      #pickUrl {
+        background-color: #555;
+      }
+      #pickUrl:hover {
+        background-color: #333;
+      }
+      p {
+        color: red;
+        font-size: 12px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>YouTube Loader</h3>
+
+	<button id="pickUrl">Pick Current URL</button>
+	
+    <input type="text" id="videoUrl" placeholder="Paste YouTube URL here" />
+    <button id="loadVideo">Load Video</button>
+    
+
+    <p id="errorMsg"></p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
